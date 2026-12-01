@@ -396,7 +396,7 @@
     <div class="modal-head"><h2>Commands for this board</h2><button class="btn ghost close" data-close>✕</button></div>
     <div class="modal-body help-body">
       <p class="help-lead">The deck builder makes the board; the finished video is made by one Terminal command (Cmd+Space, type Terminal, Enter). Set the options below, then copy the line. Every command runs from the project folder, so start with this once per session:</p>
-      <div class="cmd-line"><span class="cmd" id="cmdCd">cd ~/Desktop/Northing</span><button class="btn sm" data-copy="cmdCd">Copy</button></div>
+      <div class="cmd-line"><span class="cmd" id="cmdCd">cd ~/Projects/Northing</span><button class="btn sm" data-copy="cmdCd">Copy</button></div>
 
       <h3>Render this board</h3>
       <p class="hint" style="margin-top:0">Export the board first (<b>Export Sequence → JSON</b>) and save it to the path below.</p>
@@ -553,7 +553,7 @@
       <div class="help-callout">
         <h3 style="margin-top:0">Quick command reference</h3>
         <p style="margin-top:0">Everything runs in the Mac Terminal (Cmd+Space, type Terminal, Enter), one line at a time. Start every session by going to the project folder:</p>
-        <span class="cmd">cd ~/Desktop/Northing</span>
+        <span class="cmd">cd ~/Projects/Northing</span>
 
         <p><b>Make new clips</b> <span class="cmt">(Veo runner — reads your <code>*clip-prompts.md</code> files)</span></p>
         <span class="cmd">python3 scripts/fal-generate.py</span>
@@ -637,7 +637,7 @@
       <div class="help-callout"><b>One-time setup.</b> The renderer needs a free tool called ffmpeg. Check with <code>ffmpeg -version</code>; if it says "command not found", install it once with <code>brew install ffmpeg</code> (needs Homebrew — <code>brew --version</code> to check, and brew.sh if you don't have it). After this, skip straight to the steps below every time.</div>
       <ol class="help-steps">
         <li>Go to the project folder in Terminal:
-          <span class="cmd">cd ~/Desktop/Northing</span></li>
+          <span class="cmd">cd ~/Projects/Northing</span></li>
         <li><span class="cmt">Once after adding new clips or artifacts — tag them so the generator and audio matcher can read them:</span>
           <span class="cmd">python3 scripts/facet-index.py</span>
           <span class="cmd">python3 scripts/facet-index.py --artifacts</span>
