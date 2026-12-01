@@ -8,6 +8,12 @@
 !/site
 !/site/**
 
+# Except the deck builder's local helper (runs Generate/render from the page)
+!/scripts/
+!/scripts/deck-server.py
+!/scripts/install-deck-helper.sh
+!/Start deck helper.command
+
 # The Leaving (second project) working material — intentionally kept out of git
 # (already covered by the catch-all above; listed explicitly to record intent)
 /the-leaving/
